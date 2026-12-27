@@ -8,7 +8,7 @@ holds the source trees and GitHub Releases.
 
 **[Download](https://www.starter-project.org/en/download/)** ·
 **[Documentation](https://www.starter-project.org/en/documentation/)** ·
-**[Forum](https://forum.starter-project.org)** ·
+**[Discussions](https://github.com/orgs/starterproject/discussions)** ·
 **[Site](https://www.starter-project.org/)**
 
 Prefer the `.tar.xz` archives for `./configure && make` — they already
